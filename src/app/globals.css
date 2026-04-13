@@ -23,7 +23,7 @@
   --color-chart-3: var(--chart-3);
   --color-chart-2: var(--chart-2);
   --color-chart-1: var(--chart-1);
-  --color-ring: var(--ring);
+  --ring: var(--ring);
   --color-input: var(--input);
   --color-border: var(--border);
   --color-destructive: var(--destructive);
@@ -48,78 +48,52 @@
   --radius-4xl: calc(var(--radius) * 2.6);
 }
 
+/* Dribbble 风格主题 - 活泼渐变色彩 */
 :root {
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --radius: 0.625rem;
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
-}
-
-.dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.556 0 0);
+  --background: #fdfcfb;
+  --foreground: #1a1a2e;
+  --card: #ffffff;
+  --card-foreground: #1a1a2e;
+  --popover: #ffffff;
+  --popover-foreground: #1a1a2e;
+  /* Dribbble 标志性粉紫渐变 */
+  --primary: #e1306c;
+  --primary-foreground: #ffffff;
+  --secondary: #fce4ec;
+  --secondary-foreground: #c2185b;
+  --muted: #f8f9fa;
+  --muted-foreground: #6c757d;
+  --accent: #7c4dff;
+  --accent-foreground: #ffffff;
+  --destructive: #ff4757;
+  --border: #f0e6e8;
+  --input: #f0e6e8;
+  --ring: #e1306c;
+  /* 渐变配色 */
+  --gradient-pink: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  --gradient-purple: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%);
+  --gradient-blue: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  --gradient-coral: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+  --gradient-peach: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+  --chart-1: #f5576c;
+  --chart-2: #7c4dff;
+  --chart-3: #4facfe;
+  --chart-4: #00f2fe;
+  --chart-5: #fbc2eb;
+  --radius: 1rem;
+  --sidebar: #ffffff;
+  --sidebar-foreground: #1a1a2e;
+  --sidebar-primary: #e1306c;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #fce4ec;
+  --sidebar-accent-foreground: #c2185b;
+  --sidebar-border: #f0e6e8;
+  --sidebar-ring: #e1306c;
 }
 
 @layer base {
   * {
-    @apply border-border outline-ring/50;
+    @apply border-border;
   }
   body {
     @apply bg-background text-foreground;
@@ -127,4 +101,96 @@
   html {
     @apply font-sans;
   }
+}
+
+/* Dribbble 风格按钮渐变 */
+.btn-gradient {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  @apply text-white font-semibold shadow-lg;
+  transition: all 0.3s ease;
+}
+.btn-gradient:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px -5px rgba(245, 87, 108, 0.4);
+}
+
+/* 卡片悬浮效果 */
+.card-hover {
+  @apply transition-all duration-300;
+}
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.1);
+}
+
+/* 渐变背景 */
+.bg-gradient-dribbble {
+  background: linear-gradient(135deg, #fdfcfb 0%, #fce4ec 50%, #f8f9fa 100%);
+}
+
+/* 排行榜卡片渐变 */
+.rank-card-gradient-1 {
+  background: linear-gradient(135deg, #ffd89b 0%, #f5576c 100%);
+}
+.rank-card-gradient-2 {
+  background: linear-gradient(135deg, #c9d6ff 0%, #7c4dff 100%);
+}
+.rank-card-gradient-3 {
+  background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+}
+
+/* 答题选项按钮样式 */
+.correct {
+  border-color: #10b981 !important;
+  background-color: #ecfdf5 !important;
+  color: #059669 !important;
+  animation: correct-pulse 0.5s ease-out;
+}
+
+.wrong {
+  border-color: #ef4444 !important;
+  background-color: #fef2f2 !important;
+  color: #dc2626 !important;
+  animation: wrong-shake 0.5s ease-out;
+}
+
+.dimmed {
+  opacity: 0.5;
+  border-color: #e5e7eb !important;
+}
+
+/* 正确动画 */
+@keyframes correct-pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.02);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* 错误动画 */
+@keyframes wrong-shake {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  20%, 60% {
+    transform: translateX(-4px);
+  }
+  40%, 80% {
+    transform: translateX(4px);
+  }
+}
+
+/* 选项按钮悬浮效果 */
+button:not(:disabled):hover {
+  transform: translateY(-1px);
+}
+
+/* 选项按钮基础样式 */
+button:active:not(:disabled) {
+  transform: scale(0.98);
 }
